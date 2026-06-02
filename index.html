@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Plataforma Legal para Creadores</title>
+    <style>
+        body { background-color: #050a14; color: #e0e0e0; font-family: 'Segoe UI', sans-serif; margin: 0; padding: 20px; }
+        .wrapper { max-width: 900px; margin: auto; }
+        .card { background: linear-gradient(145deg, #1a2233, #0f1522); padding: 25px; border-radius: 15px; border: 1px solid #334155; margin-bottom: 20px; }
+        h2 { color: #fff; border-bottom: 2px solid #3b82f6; display: inline-block; padding-bottom: 5px; }
+        
+        /* Grid de Módulos */
+        .modulos-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 15px; }
+        .item { background: #253047; padding: 15px; border-radius: 10px; text-align: center; font-size: 0.9em; font-weight: bold; }
+        
+        /* Analizador */
+        .alerta-roja { color: #ff4d4d; background: #331111; padding: 10px; border-radius: 5px; margin: 10px 0; border: 1px solid #ff4d4d; }
+        .alerta-amarilla { color: #ffcc00; background: #332d11; padding: 10px; border-radius: 5px; margin: 10px 0; border: 1px solid #ffcc00; }
+        
+        /* Botones */
+        .btn-primary { background: #3b82f6; color: white; border: none; padding: 12px 25px; border-radius: 8px; cursor: pointer; font-weight: bold; }
+        .btn-primary:hover { background: #2563eb; }
+        
+        /* Perfil */
+        .perfil { display: flex; align-items: center; gap: 20px; }
+        .avatar { width: 60px; height: 60px; background: #4a5568; border-radius: 50%; }
+    </style>
+</head>
+<body>
+
+<div class="wrapper">
+    <div class="card">
+        <h2>Módulos Disponibles para Ti</h2>
+        <div class="modulos-grid">
+            <div class="item">Contratos de Colaboración</div>
+            <div class="item">Normas y Publicidad</div>
+            <div class="item">Propiedad Intelectual</div>
+            <div class="item">Fiscalidad SUNAT</div>
+        </div>
+        <p>Progreso: 60%</p>
+    </div>
+
+    <div class="card">
+        <h2>2. ANALIZADOR DE CONTRATOS</h2>
+        <div class="alerta-roja">Fecha de Pago: No especificada.</div>
+        <div class="alerta-amarilla">Uso de Contenido: Derechos exclusivos sobre tu imagen y contenido.</div>
+        <button class="btn-primary">SOLICITAR REVISIÓN LEGAL</button>
+    </div>
+
+    <div class="card">
+        <h2>3. QUIZ DE PREVENCIÓN LEGAL</h2>
+        <p>¿La marca quiere exclusividad por 1 año sin pagarte. ¿Qué haces?</p>
+        <button class="btn-primary" style="display:block; margin-bottom: 10px; width: 100%;">Negocio mejores términos</button>
+        <button class="btn-primary" style="background: #4b5563;">RESPONDER</button>
+    </div>
+
+    <div class="card">
+        <h2>4. PERFIL DEL CREADOR</h2>
+        <div class="perfil">
+            <div class="avatar"></div>
+            <div>
+                <h3>Andrea Villaneuva</h3>
+                <p>RUC Estructurado | Marca Protegida</p>
+                <button class="btn-primary">DESCARGAR CONTRATOS</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
